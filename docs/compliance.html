@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>合规声明 · 大黑鱼</title>
+<style>
+  :root { --bg:#fff; --fg:#0f1115; --sub:#61666b; --line:#ebedf0; --brand:#3964fe; --th:#f5f6f8; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#151517; --fg:#f9fafb; --sub:#9aa0a6; --line:#2c2c2e; --brand:#6f92ff; --th:#1d1d1f; }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin:0; padding:20px 16px calc(32px + env(safe-area-inset-bottom));
+    background:var(--bg); color:var(--fg);
+    font-family:-apple-system,"HarmonyOS Sans SC","PingFang SC","Microsoft YaHei",sans-serif;
+    font-size:15px; line-height:1.8; word-break:break-word;
+  }
+  h1 { font-size:20px; margin:0 0 6px; }
+  .updated { color:var(--sub); font-size:12.5px; margin-bottom:18px; }
+  h2 { font-size:15.5px; margin:26px 0 8px; }
+  h3 { font-size:14.5px; margin:16px 0 6px; }
+  p { margin:0 0 10px; }
+  ul { margin:0 0 10px; padding-left:20px; }
+  li { margin:0 0 6px; }
+  .note { background:rgba(57,100,254,.08); border-left:3px solid var(--brand);
+    padding:10px 12px; border-radius:6px; margin:0 0 18px; font-size:14px; }
+  .tbl { width:100%; border-collapse:collapse; margin:10px 0 16px; font-size:13px; }
+  .tbl th, .tbl td { border:1px solid var(--line); padding:8px 9px; text-align:left; vertical-align:top; }
+  .tbl th { background:var(--th); font-weight:600; white-space:nowrap; }
+  .yes { color:#1a9f45; font-weight:600; }
+  .no { color:var(--sub); }
+  a { color:var(--brand); text-decoration:underline; text-underline-offset:2px; }
+  .foot { margin-top:28px; padding-top:14px; border-top:1px solid var(--line); color:var(--sub); font-size:13px; }
+</style>
+</head>
+<body>
+
+<h1>合规声明</h1>
+<div class="updated">更新日期：2026 年 12 月 10 日 &nbsp;·&nbsp; 版本 1.0</div>
+
+<div class="note">
+  本页汇总三项与你的隐私和权限相关的事实：<strong>第三方信息共享清单</strong>、
+  <strong>个人信息收集清单</strong>、<strong>应用权限申请与使用说明</strong>。
+  本软件<strong>无广告、无统计、未接入任何第三方 SDK</strong>。
+</div>
+
+<h2>一、第三方信息共享清单</h2>
+<p>
+  本软件不运营任何服务器，<strong>不会把你的信息上传给开发者</strong>。
+  唯一的信息流向是：由你的手机直接请求 DeepSeek 官方接口。
+</p>
+<table class="tbl">
+  <thead>
+    <tr><th>第三方</th><th>共享内容</th><th>目的</th><th>方式</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>DeepSeek 开放平台<br><span class="no">api.deepseek.com</span></td>
+      <td>你的 API 密钥<br>对话内容（含你上传的图片、文件）</td>
+      <td>调用大模型生成回复</td>
+      <td>HTTPS 直连<br>不经过开发者服务器，不落第三方中转</td>
+    </tr>
+  </tbody>
+</table>
+<p>
+  除此之外<strong>没有任何第三方</strong>接收你的信息：
+  无广告平台、无统计平台、无推送服务、无社交分享 SDK、无崩溃上报服务。
+</p>
+<p>
+  DeepSeek 对这些数据的处理，适用其
+  <a href="https://cdn.deepseek.com/policies/zh-CN/deepseek-privacy-policy.html" target="_blank" rel="noreferrer">《隐私政策》</a>。
+  你可在
+  <a href="https://platform.deepseek.com/" target="_blank" rel="noreferrer">DeepSeek 开放平台</a>
+  查看与管理自己的账号与密钥。
+</p>
+
+<h2>二、个人信息收集清单</h2>
+<p>本软件<strong>不收集</strong>任何可识别你身份的个人信息。逐项说明如下：</p>
+<table class="tbl">
+  <thead>
+    <tr><th>信息类型</th><th>是否收集</th><th>用途</th><th>存储位置</th><th>保存期限</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>姓名 / 手机号 / 身份证号</td><td class="no">不收集</td><td>—</td><td>—</td><td>—</td></tr>
+    <tr><td>位置信息</td><td class="no">不收集</td><td>—</td><td>—</td><td>—</td></tr>
+    <tr><td>通讯录 / 短信 / 通话记录</td><td class="no">不收集</td><td>—</td><td>—</td><td>—</td></tr>
+    <tr><td>设备标识（IMEI / OAID / SN）</td><td class="no">不收集</td><td>—</td><td>—</td><td>—</td></tr>
+    <tr><td>应用列表</td><td class="no">不收集</td><td>—</td><td>—</td><td>—</td></tr>
+    <tr><td>剪贴板内容</td><td class="no">不主动读取</td><td>仅在你主动长按粘贴时使用</td><td>不留存</td><td>—</td></tr>
+    <tr>
+      <td><strong>API 密钥</strong></td>
+      <td class="yes">仅存本机</td>
+      <td>调用 DeepSeek 接口</td>
+      <td>应用沙箱 localStorage</td>
+      <td>你删除或卸载前</td>
+    </tr>
+    <tr>
+      <td><strong>聊天记录</strong></td>
+      <td class="yes">仅存本机</td>
+      <td>本地展示与续聊</td>
+      <td>应用沙箱 IndexedDB</td>
+      <td>你删除或卸载前</td>
+    </tr>
+    <tr>
+      <td><strong>你上传的图片 / 文件</strong></td>
+      <td class="yes">仅存本机</td>
+      <td>随对话发送给模型</td>
+      <td>应用沙箱 IndexedDB</td>
+      <td>你删除或卸载前</td>
+    </tr>
+    <tr>
+      <td><strong>语音输入</strong></td>
+      <td class="yes">不存储</td>
+      <td>实时转成文字填入输入框</td>
+      <td>不落盘、不上传</td>
+      <td>即时丢弃</td>
+    </tr>
+  </tbody>
+</table>
+<p>
+  上表标注“仅存本机”的内容，<strong>不会上传到开发者的任何服务器</strong>，
+  开发者无法读取。<strong>卸载应用或清除应用数据即永久删除</strong>。
+</p>
+
+<h2>三、应用权限申请与使用说明</h2>
+<table class="tbl">
+  <thead>
+    <tr><th>权限</th><th>何时申请</th><th>用途</th><th>拒绝的后果</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>麦克风</strong></td>
+      <td>你点击「语音输入」时<br><span class="no">（不是一打开就申请）</span></td>
+      <td>把你说的话转成文字</td>
+      <td>仅无法语音输入<br>打字功能不受影响</td>
+    </tr>
+    <tr>
+      <td><strong>网络</strong></td>
+      <td>安装后系统自动授予</td>
+      <td>访问 DeepSeek 接口<br>加载你点开的网页</td>
+      <td>无法使用核心功能</td>
+    </tr>
+    <tr>
+      <td>相机 / 相册</td>
+      <td class="no">本应用不申请</td>
+      <td>拍照、选图由系统相机与系统相册应用完成</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>位置 / 通讯录 / 短信 / 通话 / 后台自启动</td>
+      <td class="no">本应用不申请</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+  </tbody>
+</table>
+<p>
+  本应用<strong>不会在用户同意隐私政策前申请任何权限</strong>，
+  也不会在拒绝后反复弹窗、强制退出或限制其他功能。
+</p>
+
+<h2>四、数据存储与删除</h2>
+<ul>
+  <li><strong>存储位置</strong>：全部位于本机应用沙箱，不上云、不同步</li>
+  <li><strong>删除方式</strong>：应用内「设置 → 数据管理 → 删除所有对话」可清空聊天；
+      卸载应用则清空全部数据</li>
+  <li><strong>备份方式</strong>：应用内「设置 → 数据管理 → 导出所有历史对话」
+      可导出为文件自行保存</li>
+</ul>
+<p>
+  请特别留意：<strong>卸载应用或清除应用数据后，数据无法恢复</strong>，
+  开发者也无任何副本可供找回。
+</p>
+
+
+<h2>五、开源声明</h2>
+<p>
+  本软件（不含界面所基于的官方 chat-demo 部分）以 <strong>MIT 许可证</strong>开源，
+  任何人都可以自由使用、修改、分发，包括商业用途，只需保留版权与许可声明。
+</p>
+<table class="tbl">
+  <thead><tr><th>项目</th><th>内容</th></tr></thead>
+  <tbody>
+    <tr><td>本应用源码</td><td><a href="https://github.com/PLACEHOLDER/daheiyu" target="_blank" rel="noreferrer">github.com/PLACEHOLDER/daheiyu</a></td></tr>
+    <tr><td>本应用许可证</td><td>MIT</td></tr>
+    <tr><td>界面来源</td><td><a href="https://github.com/deepseek-ai/chat-demo" target="_blank" rel="noreferrer">deepseek-ai/chat-demo</a>（MIT，已保留其版权声明）</td></tr>
+  </tbody>
+</table>
+<p>
+  说明：本应用名称「大黑鱼」、图标为原创设计，不在 MIT 授权范围内，
+  未经许可请勿用于其他分发渠道的命名与图标。
+</p>
+<h2>六、联系我们</h2>
+<p>
+  对本声明有任何疑问，请联系<strong>大黑鱼</strong>，邮箱：
+  <a href="mailto:Alan3990891301@outlook.com">Alan3990891301@outlook.com</a>
+</p>
+
+<div class="foot">
+  大黑鱼 · 第三方开源客户端 · 界面基于 DeepSeek 官方 chat-demo（MIT License）<br>
+  本软件与 DeepSeek 官方无隶属或合作关系。
+</div>
+
+</body>
+</html>
+
+
+
