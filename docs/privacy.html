@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>隐私政策 · 大黑鱼</title>
+<style>
+  :root { --bg:#fff; --fg:#0f1115; --sub:#61666b; --line:#ebedf0; --brand:#3964fe; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#151517; --fg:#f9fafb; --sub:#9aa0a6; --line:#2c2c2e; --brand:#6f92ff; }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin:0; padding:20px 20px calc(32px + env(safe-area-inset-bottom));
+    background:var(--bg); color:var(--fg);
+    font-family:-apple-system,"HarmonyOS Sans SC","PingFang SC","Microsoft YaHei",sans-serif;
+    font-size:15px; line-height:1.85; word-break:break-word;
+  }
+  h1 { font-size:20px; margin:0 0 6px; }
+  .updated { color:var(--sub); font-size:12.5px; margin-bottom:18px; }
+  h2 { font-size:15.5px; margin:26px 0 8px; }
+  h3 { font-size:14.5px; margin:16px 0 6px; }
+  p { margin:0 0 10px; }
+  ol, ul { margin:0 0 10px; padding-left:22px; }
+  li { margin:0 0 6px; }
+  .note { background:rgba(57,100,254,.08); border-left:3px solid var(--brand);
+    padding:10px 12px; border-radius:6px; margin:0 0 18px; font-size:14px; }
+  .warn { background:rgba(255,149,0,.10); border-left:3px solid #ff9500;
+    padding:10px 12px; border-radius:6px; margin:12px 0 18px; font-size:14px; }
+  a { color:var(--brand); text-decoration:underline; text-underline-offset:2px; }
+  .foot { margin-top:28px; padding-top:14px; border-top:1px solid var(--line); color:var(--sub); font-size:13px; }
+</style>
+</head>
+<body>
+
+<h1>隐私政策</h1>
+<div class="updated">更新日期：2026 年 12 月 10 日 &nbsp;·&nbsp; 版本 1.0</div>
+
+<div class="note">
+  <strong>一句话概括：</strong>本应用不收集、不上传、不保存你的任何个人信息。
+  你的 API 密钥、聊天记录、附件全部只存在你自己的手机里。
+  <strong>本应用无广告、无统计、无任何第三方 SDK。</strong>
+  <br><strong>本政策中加粗显示的条款与你权益有重大关系，请你重点阅读。</strong>
+</div>
+
+<h2>一、我们是谁</h2>
+<p>
+  「大黑鱼」是一款<strong>免费、开源的第三方客户端</strong>，不是 DeepSeek 官方应用，
+  与 DeepSeek 无隶属或合作关系。界面基于 DeepSeek 官方开源的 chat-demo 项目（MIT 许可证）构建。
+  本应用<strong>不提供模型服务、不运营服务器、不代理请求</strong>，仅提供界面与交互框架。
+</p>
+
+<h2>二、我们不收集哪些信息</h2>
+<p>本应用<strong>不会</strong>收集、上传或分析以下任何内容：</p>
+<ul>
+  <li>姓名、手机号、身份证号等身份信息</li>
+  <li>位置信息</li>
+  <li>通讯录、短信、通话记录</li>
+  <li>设备唯一标识（IMEI、OAID、Android ID 等）</li>
+  <li>聊天内容与生成内容</li>
+  <li>使用行为、点击记录、崩溃日志（本应用未接入任何统计或埋点服务）</li>
+</ul>
+
+<h2>三、API 密钥的处理</h2>
+
+<h3>3.1 如何获取</h3>
+<p>
+  本应用<strong>不提供、不赠送、不代购</strong> API 密钥。你需要自行前往
+  <a href="https://platform.deepseek.com/" target="_blank" rel="noreferrer">DeepSeek 开放平台</a>
+  注册并创建，见
+  <a href="https://platform.deepseek.com/api_keys" target="_blank" rel="noreferrer">API Keys 页面</a>。
+</p>
+
+<h3>3.2 如何存储</h3>
+<p>
+  你在本应用中填写的密钥，<strong>仅以明文形式保存在本机应用沙箱内</strong>（localStorage）。
+  本应用<strong>不上传、不中转、不备份</strong>该密钥，开发者无法读取，也不会收到任何副本。
+</p>
+<p>
+  需要说明：本应用<strong>未对密钥做加密存储</strong>。
+  这是刻意选择，以便你在应用内随时查看与修改；但也意味着
+  <strong>任何能解锁你手机的人或程序，都有可能读取到它</strong>。
+</p>
+
+<h3>3.3 如何使用</h3>
+<p>
+  该密钥仅用于由本应用直接向 DeepSeek 官方接口
+  （<a href="https://api.deepseek.com" target="_blank" rel="noreferrer">api.deepseek.com</a>）发起请求，
+  请求中会携带你的密钥与对话内容。这部分数据由 DeepSeek 处理，
+  适用其
+  <a href="https://cdn.deepseek.com/policies/zh-CN/deepseek-privacy-policy.html" target="_blank" rel="noreferrer">《隐私政策》</a>。
+</p>
+
+<div class="warn">
+  <strong>3.4 密钥保管责任</strong><br>
+  你应自行妥善保管密钥。以下情形导致的密钥泄露、被盗用、被滥用及其产生的费用与损失，
+  <strong>本应用开发者不承担任何责任</strong>：
+  <ul style="margin:8px 0 0">
+    <li>将密钥保存在本应用之外的位置（笔记、聊天记录、截图、网盘、代码仓库等）；</li>
+    <li>将密钥告知、转发、分享给他人或在公开渠道展示；</li>
+    <li>在越狱、Root、被植入恶意软件或已被他人控制的设备上使用本应用；</li>
+    <li>设备丢失、未设锁屏密码，导致他人可直接打开本应用读取密钥；</li>
+    <li>因你自身操作不当导致的泄露。</li>
+  </ul>
+  密钥一旦泄露，请立即前往 DeepSeek 开放平台<strong>吊销并重建</strong>。
+</div>
+
+<h2>四、数据存在哪里</h2>
+<p>
+  聊天记录、上传的图片与文件，全部保存在本机应用沙箱内的浏览器存储
+  （localStorage 与 IndexedDB），<strong>不会上传到开发者的任何服务器</strong>。
+</p>
+<p>
+  <strong>卸载应用、清除应用数据或恢复出厂设置，都会永久删除这些内容且无法恢复。</strong>
+  建议定期通过「设置 → 数据管理 → 导出所有历史对话」备份。
+</p>
+
+<h2>五、我们申请了哪些权限</h2>
+<ul>
+  <li><strong>麦克风</strong>：仅在你点击语音输入时申请，用于把语音转成文字。
+      你可以拒绝，拒绝后仍可正常打字使用。</li>
+  <li><strong>相机与相册</strong>：拍照与选图由系统相机、系统相册应用完成，
+      本应用不直接申请相机权限，也不会读取你未主动选择的照片。</li>
+  <li><strong>网络</strong>：仅用于访问 DeepSeek 官方接口，以及在你点开链接时加载对应网页。</li>
+</ul>
+<p>本应用<strong>不申请</strong>位置、通讯录、短信、通话记录、后台自启动等任何其他权限。</p>
+
+<h2>六、无广告、无第三方 SDK</h2>
+<p>
+  本应用<strong>不含任何广告</strong>，不接入广告平台、不做个性化推荐、不做用户画像。
+</p>
+<p>
+  本应用<strong>未接入任何第三方 SDK</strong>：无统计 SDK、无推送 SDK、无社交分享 SDK、
+  无崩溃上报 SDK。因此不存在“第三方 SDK 收集你的信息”的情形。
+  分享功能调用的是系统自带分享面板，由系统完成，不经过任何第三方服务器。
+</p>
+
+<h2>七、内容安全与你的义务</h2>
+<p>
+  7.1 本应用仅为工具，但你使用本应用输入与获取的内容，需遵守法律法规。
+  依据《互联网信息服务管理办法》《网络信息内容生态治理规定》
+  《生成式人工智能服务管理暂行办法》《人工智能生成合成内容标识办法》等规定，
+  <strong>你不得输入、利用本服务输出或传播以下违法不良信息</strong>：
+</p>
+<ol>
+  <li>反对宪法所确定的基本原则的；</li>
+  <li>危害国家安全，泄露国家秘密，颠覆国家政权，破坏国家统一的；</li>
+  <li>损害国家荣誉和利益的；</li>
+  <li>歪曲、丑化、亵渎、否定英雄烈士事迹和精神，以侮辱、诽谤或者其他方式侵害英雄烈士的姓名、肖像、名誉、荣誉的；</li>
+  <li>宣扬恐怖主义、极端主义或者煽动实施恐怖活动、极端主义活动的；</li>
+  <li>煽动民族仇恨、民族歧视，破坏民族团结的；</li>
+  <li>破坏国家宗教政策，宣扬邪教和封建迷信的；</li>
+  <li>散布谣言，扰乱经济秩序和社会秩序的；</li>
+  <li>散布淫秽、色情、赌博、暴力、凶杀、恐怖或者教唆犯罪的；</li>
+  <li>侮辱或者诽谤他人，侵害他人名誉、隐私和其他合法权益的；</li>
+  <li>法律、行政法规禁止的其他内容。</li>
+</ol>
+<p>
+  7.2 你不得以变体、乱码、谐音等方式恶意规避内容检测，
+  不得擅自删除、篡改生成内容的 AI 标识。
+</p>
+<p>
+  7.3 因你违反上述规定产生的任何后果，<strong>由你本人承担，与本应用开发者无关</strong>。
+  但<strong>本政策不排除、也不限制法律强制规定你享有的权利</strong>，
+  不免除开发者依法应当承担的责任。
+</p>
+
+<h2>八、未成年人</h2>
+<p>
+  本应用不面向 14 周岁以下未成年人。若你是未成年人，
+  请在法定监护人陪同下阅读本政策，并在监护人同意后使用；
+  由监护人承担因使用本应用产生的相应责任。
+</p>
+
+<h2>九、政策变更</h2>
+<p>
+  本政策可能随版本更新而调整。重大变更会在应用内显著位置提示。
+  继续使用即视为接受更新后的政策。
+</p>
+
+<h2>十、联系我们</h2>
+<p>
+  如对本政策有任何疑问、意见或投诉，请联系<strong>大黑鱼</strong>，邮箱：
+  <a href="mailto:Alan3990891301@outlook.com">Alan3990891301@outlook.com</a>
+</p>
+
+<div class="foot">
+  大黑鱼 · 第三方开源客户端 · 界面基于 DeepSeek 官方 chat-demo（MIT License）<br>
+  本软件与 DeepSeek 官方无隶属或合作关系。
+</div>
+
+</body>
+</html>
+
+
