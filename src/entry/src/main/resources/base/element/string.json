@@ -1,0 +1,26 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "ChatClient 聊天客户端"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "ChatClient 聊天客户端"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "ChatClient"
+    },
+    {
+      "name": "reason_mic",
+      "value": "用于语音输入，把你说的话转成文字"
+    },
+    {
+      "name": "reason_camera",
+      "value": "用于拍照上传图片给模型"
+    }
+  ]
+}
+
+
