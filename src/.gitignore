@@ -1,0 +1,45 @@
+# 构建产物
+build/
+entry/build/
+.hvigor/
+.hvigor/cache/
+entry/.preview/
+*.har
+*.hsp
+
+# 依赖
+node_modules/
+oh_modules/
+.pnpm-store/
+
+# 签名材料 —— 绝不能提交
+signing/
+*.p12
+*.cer
+*.p7b
+*.csr
+*.jks
+*.keystore
+
+# 版本归档（体积大，走 Release 分发）
+versions/
+
+# 上架资料（含截图与身份证类材料）
+上架资料/
+
+# 本地环境
+local.properties
+.idea/
+.vscode/
+*.log
+.DS_Store
+Thumbs.db
+
+# 临时文件
+*.tmp
+*.bak
+tokens.txt
+*.key
+
+# 法律文档（含联系邮箱与产品名，仅在线托管，不进仓库）
+entry/src/main/resources/rawfile/legal/
