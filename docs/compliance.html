@@ -32,12 +32,18 @@
   .no { color:var(--sub); }
   a { color:var(--brand); text-decoration:underline; text-underline-offset:2px; }
   .foot { margin-top:28px; padding-top:14px; border-top:1px solid var(--line); color:var(--sub); font-size:13px; }
+
+  .toc { background: rgba(57,100,254,.06); border-left: 3px solid var(--brand);
+    border-radius: 6px; padding: 12px 14px; margin: 0 0 18px; font-size: 13.5px; }
+  .toc-t { font-weight: 600; margin-bottom: 6px; }
+  .toc ol { margin: 0; padding-left: 20px; line-height: 1.9; }
+  .toc a { color: inherit; text-decoration: none; }
 </style>
 </head>
 <body>
 
 <h1>合规声明</h1>
-<div class="updated">更新日期：2026 年 12 月 10 日 &nbsp;·&nbsp; 版本 1.0</div>
+<div class="updated">更新日期：2026 年 12 月 12 日 &nbsp;·&nbsp; 版本 1.0</div>
 
 <div class="note">
   本页汇总三项与你的隐私和权限相关的事实：<strong>第三方信息共享清单</strong>、
@@ -45,7 +51,8 @@
   本软件<strong>无广告、无统计、未接入任何第三方 SDK</strong>。
 </div>
 
-<h2>一、第三方信息共享清单</h2>
+<nav class="toc"><div class="toc-t">目录</div><ol><li><a href="#s1">一、第三方信息共享清单</a></li><li><a href="#s2">二、个人信息收集清单</a></li><li><a href="#s3">三、应用权限申请与使用说明</a></li><li><a href="#s4">四、数据存储与删除</a></li><li><a href="#s5">五、开源声明</a></li><li><a href="#s6">六、未成年人</a></li><li><a href="#s7">七、联系我们</a></li></ol></nav>
+<h2 id="s1">一、第三方信息共享清单</h2>
 <p>
   本软件不运营任何服务器，<strong>不会把你的信息上传给开发者</strong>。
   唯一的信息流向是：由你的手机直接请求 DeepSeek 官方接口。
@@ -75,7 +82,7 @@
   查看与管理自己的账号与密钥。
 </p>
 
-<h2>二、个人信息收集清单</h2>
+<h2 id="s2">二、个人信息收集清单</h2>
 <p>本软件<strong>不收集</strong>任何可识别你身份的个人信息。逐项说明如下：</p>
 <table class="tbl">
   <thead>
@@ -111,10 +118,10 @@
     </tr>
     <tr>
       <td><strong>语音输入</strong></td>
-      <td class="yes">不存储</td>
-      <td>实时转成文字填入输入框</td>
-      <td>不落盘、不上传</td>
-      <td>即时丢弃</td>
+      <td class="yes">不存储原件</td>
+      <td>实时发送至 DeepSeek 语音识别接口转成文字</td>
+      <td>不落盘</td>
+      <td>识别完成即丢弃</td>
     </tr>
   </tbody>
 </table>
@@ -123,7 +130,7 @@
   开发者无法读取。<strong>卸载应用或清除应用数据即永久删除</strong>。
 </p>
 
-<h2>三、应用权限申请与使用说明</h2>
+<h2 id="s3">三、应用权限申请与使用说明</h2>
 <table class="tbl">
   <thead>
     <tr><th>权限</th><th>何时申请</th><th>用途</th><th>拒绝的后果</th></tr>
@@ -136,8 +143,8 @@
       <td>仅无法语音输入<br>打字功能不受影响</td>
     </tr>
     <tr>
-      <td><strong>网络</strong></td>
-      <td>安装后系统自动授予</td>
+      <td><strong>网络（联网）</strong></td>
+      <td>系统自动允许<br><span class="no">（非敏感权限，无需弹窗）</span></td>
       <td>访问 DeepSeek 接口<br>加载你点开的网页</td>
       <td>无法使用核心功能</td>
     </tr>
@@ -156,11 +163,11 @@
   </tbody>
 </table>
 <p>
-  本应用<strong>不会在用户同意隐私政策前申请任何权限</strong>，
-  也不会在拒绝后反复弹窗、强制退出或限制其他功能。
+  除系统自动允许的<strong>联网能力</strong>外，本应用<strong>不会在你同意隐私政策前申请任何权限</strong>；
+  麦克风只在你点击语音输入时申请，拒绝后不会反复弹窗、不会强制退出，也不影响其他功能。
 </p>
 
-<h2>四、数据存储与删除</h2>
+<h2 id="s4">四、数据存储与删除</h2>
 <ul>
   <li><strong>存储位置</strong>：全部位于本机应用沙箱，不上云、不同步</li>
   <li><strong>删除方式</strong>：应用内「设置 → 数据管理 → 删除所有对话」可清空聊天；
@@ -174,7 +181,7 @@
 </p>
 
 
-<h2>五、开源声明</h2>
+<h2 id="s5">五、开源声明</h2>
 <p>
   本软件（不含界面所基于的官方 chat-demo 部分）以 <strong>MIT 许可证</strong>开源，
   任何人都可以自由使用、修改、分发，包括商业用途，只需保留版权与许可声明。
@@ -182,28 +189,36 @@
 <table class="tbl">
   <thead><tr><th>项目</th><th>内容</th></tr></thead>
   <tbody>
-    <tr><td>本应用源码</td><td><a href="https://github.com/HangZhouXi/daheiyu" target="_blank" rel="noreferrer">github.com/HangZhouXi/daheiyu</a></td></tr>
+    <tr><td>本应用源码</td><td>github.com/HangZhouXi/daheiyu</td></tr>
     <tr><td>本应用许可证</td><td>MIT</td></tr>
-    <tr><td>界面来源</td><td><a href="https://github.com/deepseek-ai/chat-demo" target="_blank" rel="noreferrer">deepseek-ai/chat-demo</a>（MIT，已保留其版权声明）</td></tr>
+    <tr><td>界面来源</td><td>deepseek-ai/chat-demo（MIT，已保留其版权声明）</td></tr>
   </tbody>
 </table>
+<h2 id="s6">六、未成年人</h2>
 <p>
-  说明：本应用名称「大黑鱼」、图标为原创设计，不在 MIT 授权范围内，
-  未经许可请勿用于其他分发渠道的命名与图标。
+  本应用面向 <strong>16 周岁以上</strong>用户。若你未满 16 周岁，
+  请在法定监护人陪同下阅读本声明及相关协议，并在取得监护人同意后使用。
 </p>
-<h2>六、联系我们</h2>
+<h2 id="s7">七、联系我们</h2>
 <p>
   对本声明有任何疑问，请联系<strong>大黑鱼</strong>，邮箱：
   <a href="mailto:Alan3990891301@outlook.com">Alan3990891301@outlook.com</a>
 </p>
 
-<div class="foot">本声明亦发布于：<a href="https://hangzhouxi.github.io/daheiyu/compliance.html">https://hangzhouxi.github.io/daheiyu/compliance.html</a><br>
+<div class="foot">
   大黑鱼 · 第三方开源客户端 · 界面基于 DeepSeek 官方 chat-demo（MIT License）<br>
   本软件与 DeepSeek 官方无隶属或合作关系。
 </div>
 
 </body>
 </html>
+
+
+
+
+
+
+
 
 
 
