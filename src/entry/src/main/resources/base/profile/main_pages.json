@@ -1,0 +1,9 @@
+{
+  "src": [
+    "pages/WebApp",
+    "pages/Browser",
+    "pages/Preview",
+    "pages/Index",
+    "pages/Settings"
+  ]
+}
